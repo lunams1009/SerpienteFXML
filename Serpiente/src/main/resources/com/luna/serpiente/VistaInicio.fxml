@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500" prefWidth="700" style="-fx-background-color: linear-gradient(to bottom right, #000428, #004e92);" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.luna.serpiente.ControladorInicio">
+    
+    <VBox alignment="CENTER" layoutX="160" layoutY="100" spacing="25" />
+     
+           <Label layoutX="190.0" layoutY="83.0" text="SNAKE EVOLUTION" textFill="WHITE">
+         <font>
+             <Font name="System Bold" size="36" />
+         </font>
+     </Label>
+     
+        <VBox alignment="CENTER" layoutX="205.0" layoutY="151.0" spacing="15" style="-fx-background-color: rgba(0,20,40,0.8); -fx-padding: 25; -fx-background-radius: 15;">
+         
+            <Label text="Selecciona modo de control:" textFill="#88ffff">
+             <font>
+                 <Font name="System Bold" size="16" />
+             </font>
+         </Label>
+         
+            <ComboBox fx:id="selectorModo" prefWidth="250" />
+         
+            <Button fx:id="botonIniciar" onAction="#manejarInicio" prefHeight="45" prefWidth="180" style="-fx-background-color: #00a8ff; -fx-text-fill: white; -fx-font-size: 16; -fx-background-radius: 8;" text="JUGAR" />
+         
+            <Button fx:id="botonSalir" prefHeight="45" prefWidth="180" style="-fx-background-color: #ff416c; -fx-text-fill: white; -fx-font-size: 16; -fx-background-radius: 8;" text="SALIR" />
+         
+        </VBox>
+     
+        <Label layoutX="242.0" layoutY="406.0" opacity="0.7" text="Usa ratón, teclado, táctil o voz para jugar" textFill="#aaddff">
+         <font>
+             <Font name="System" size="12" />
+         </font>
+     </Label>
+    
+</AnchorPane>
